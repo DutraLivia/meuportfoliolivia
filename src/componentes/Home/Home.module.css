@@ -1,0 +1,17 @@
+.home {
+    padding: 3rem 7.5rem 6.25rem;
+    background-color: var(--vermelho-rosado);
+    color: var(--branco);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .minhaFoto {
+    width: 1520px;      
+    height: auto;     
+    object-fit: cover;  
+    display: block;      
+    padding-top: 80px;
+  }
+ 
+ 

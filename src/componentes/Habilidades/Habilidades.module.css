@@ -1,0 +1,42 @@
+.fundo {
+    background-color: #ffe4ec;
+    border-radius: 20px;
+    width: 970px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin: 20px auto;
+    position: relative;
+    box-shadow: 5px 5px 10px #22222270;
+  }
+  
+  .titulo {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #d63384;
+    margin-bottom: 40px; 
+  }
+  
+  .card_icones {
+    color: #d63384;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    grid-gap: 30px;                        
+    font-size: 3.5rem;                    
+    justify-items: center;                 
+    width: 80%; 
+    padding-top: 60px;                           
+  }
+  
+  /* Segunda linha (3 ícones) ocupando o meio */
+  .card_icones > :nth-child(6),
+  .card_icones > :nth-child(7),
+  .card_icones > :nth-child(8) {
+    grid-column: span 1;
+  }
+  
+  .card_icones > :nth-child(6) { grid-column: 2; } 
+  .card_icones > :nth-child(7) { grid-column: 3; } 
+  .card_icones > :nth-child(8) { grid-column: 4; } 
